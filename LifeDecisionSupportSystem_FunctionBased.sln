@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LifeDecisionSupportSystem_FunctionBased", "LifeDecisionSupportSystem_FunctionBased\LifeDecisionSupportSystem_FunctionBased.csproj", "{5CC7F338-5DCF-48B5-A7CE-E92586BE03B9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5CC7F338-5DCF-48B5-A7CE-E92586BE03B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CC7F338-5DCF-48B5-A7CE-E92586BE03B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5CC7F338-5DCF-48B5-A7CE-E92586BE03B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5CC7F338-5DCF-48B5-A7CE-E92586BE03B9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5824B912-9E5D-472F-914D-D4D1908D44BE}
+	EndGlobalSection
+EndGlobal
